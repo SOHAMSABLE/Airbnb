@@ -269,17 +269,5 @@ The repository currently has a single `contextLoads` test, which needs a running
 
 ---
 
-## Known limitations
-
-A code review of this project found several security and correctness issues that should be fixed before any real deployment. See **`CODE_REVIEW.md`**.
-
-## Roadmap ideas
-- Request validation (`spring-boot-starter-validation`) and consistent HTTP status codes
-- Automatic release of expired reservations
-- Database migrations (Flyway/Liquibase) instead of `ddl-auto`
-- Unit and integration tests (Testcontainers + Stripe test events), CI pipeline, Dockerfile / docker-compose
-- A real holiday calendar for the holiday pricing strategy
-- Add a `LICENSE` file
-
 ## Author
 [SOHAMSABLE](https://github.com/SOHAMSABLE)
